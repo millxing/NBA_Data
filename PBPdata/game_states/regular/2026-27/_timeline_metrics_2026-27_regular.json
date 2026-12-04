@@ -1,10 +1,10 @@
 {
   "season": "2026-27",
   "phase": "regular",
-  "generated_at_utc": "2026-12-03T11:01:13.248265+00:00",
+  "generated_at_utc": "2026-12-04T11:00:34.619675+00:00",
   "input_dir": "/Users/robschoen/Dropbox/CC/NBA_Data/PBPdata/game_states/regular/2026-27",
   "source": "parquet",
-  "games_processed": 322,
+  "games_processed": 324,
   "games_missing_win_prob": 0,
   "games": [
     {
@@ -4835,6 +4835,36 @@
       "comeback_factor": 0.7394530359450341,
       "possession_changes": 193,
       "min_home_win_prob": 0.2605469640549659,
+      "max_home_win_prob": 1.0
+    },
+    {
+      "game_id": "0022600338",
+      "game_date": "2026-12-03",
+      "game_type": "regular_season",
+      "home_team": "CHI",
+      "road_team": "CLE",
+      "home_score": 104,
+      "road_score": 116,
+      "winner": "road",
+      "excitement_factor": 2.1382653592989516,
+      "comeback_factor": 0.6091135790190205,
+      "possession_changes": 197,
+      "min_home_win_prob": 0.0,
+      "max_home_win_prob": 0.6091135790190205
+    },
+    {
+      "game_id": "0022600340",
+      "game_date": "2026-12-03",
+      "game_type": "regular_season",
+      "home_team": "POR",
+      "road_team": "UTA",
+      "home_score": 118,
+      "road_score": 109,
+      "winner": "home",
+      "excitement_factor": 2.760889844637768,
+      "comeback_factor": 0.8681125050946621,
+      "possession_changes": 204,
+      "min_home_win_prob": 0.13188749490533794,
       "max_home_win_prob": 1.0
     }
   ]
