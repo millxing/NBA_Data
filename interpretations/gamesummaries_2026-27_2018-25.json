@@ -1611,6 +1611,21 @@
       "generated_at": "2026-12-03T06:02:20.042916",
       "model": "gpt-5.4",
       "eight_factors": "- San Antonio's elite 60% eFG drove the win, with the home side scoring efficiently throughout.\n- Toronto's shaky 50% eFG also tilted the game toward San Antonio, as the visitors simply didn't shoot well enough.\n- Even in victory, San Antonio's dismal 13% OREB left them with very few second-chance opportunities for themselves.\n- Living at the line at a 40% FT rate, San Antonio added another major boost to its offense.\n- Toronto crashed the offensive glass at 27% OREB, a bright spot that created extra chances for the visitors but wasn't enough to overcome the home edge.\n- The Raptors' 24% FT rate kept them in range by getting them to the stripe at a healthy clip, but it did not change the result."
+    },
+    "0022600338": {
+      "generated_at": "2026-12-04T06:00:57.495965",
+      "model": "gpt-5.4",
+      "eight_factors": "- Chicago's sloppy 79% ball handling gifted Cleveland extra possessions via turnovers, the game's biggest four-factor swing.\n- At a frigid 49% eFG, Chicago never found enough shooting efficiency, a major driver of the home loss.\n- Cleveland's own 49% eFG was shaky, and that cold shooting was a bright spot that helped keep Chicago within range.\n- Crashing to a 32% OREB, Chicago consistently created second-chance opportunities for itself, but it wasn't enough to overcome the other gaps.\n- Cleveland generated extra looks for itself on the offensive glass with a strong 29% OREB, adding another edge in the road win.\n- Clean 88% ball handling from Cleveland kept possessions secure and denied Chicago extra turnover chances.\n- Cleveland also drew fouls at a healthy rate, posting a 26% FT rate and adding steady offense at the stripe."
+    },
+    "0022600337": {
+      "generated_at": "2026-12-04T06:01:02.127043",
+      "model": "gpt-5.4",
+      "eight_factors": "- Miami's elite 61% eFG was the biggest driver of the win, powering the home side's offensive efficiency.\n- Second-chance opportunities were scarce for Miami at 13% OREB, a major weakness that kept Washington in the game.\n- Washington shot an efficient 58% eFG, a bright spot that kept the visitors competitive but wasn't enough to overcome Miami.\n- At just 15% OREB, Washington generated almost no second-chance looks for itself, a clear boost for Miami.\n- Miami protected the ball with strong 90% ball handling, keeping possessions secure and denying Washington extra chances.\n- Washington rarely got to the stripe, posting an anemic 8% FT rate that worked in Miami's favor.\n- Steady 88% ball handling helped Washington limit turnovers and keep its possessions, but it still fell short on the road."
+    },
+    "0022600340": {
+      "generated_at": "2026-12-04T06:01:08.478506",
+      "model": "gpt-5.4",
+      "eight_factors": "- Portland's dominant 41% OREB fueled the biggest swing of the night, creating a steady stream of second-chance opportunities for the home side.\n- Utah shot a shaky 48% eFG, and that inefficient scoring profile was a major driver of Portland's win.\n- Portland's dismal 80% ball handling nearly swung things back, with turnovers gifting Utah extra possessions.\n- Utah lived at the line with an elite 38% FT rate, a major reason the visitors stayed within range.\n- At just 18% OREB, Utah generated very few second-chance opportunities for itself.\n- Sloppy Utah ball handling also mattered: their 84% mark handed Portland extra possessions via turnovers.\n- Portland's 24% FT rate gave the home team a useful boost by getting them to the stripe at a healthy clip.\n- Despite the win, Portland's 53% eFG was only a mild drag, as the home team didn't shoot it especially efficiently."
     }
   },
   "decomposition_model_id": "json_contributions"
