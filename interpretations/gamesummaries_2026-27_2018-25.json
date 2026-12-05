@@ -1626,6 +1626,16 @@
       "generated_at": "2026-12-04T06:01:08.478506",
       "model": "gpt-5.4",
       "eight_factors": "- Portland's dominant 41% OREB fueled the biggest swing of the night, creating a steady stream of second-chance opportunities for the home side.\n- Utah shot a shaky 48% eFG, and that inefficient scoring profile was a major driver of Portland's win.\n- Portland's dismal 80% ball handling nearly swung things back, with turnovers gifting Utah extra possessions.\n- Utah lived at the line with an elite 38% FT rate, a major reason the visitors stayed within range.\n- At just 18% OREB, Utah generated very few second-chance opportunities for itself.\n- Sloppy Utah ball handling also mattered: their 84% mark handed Portland extra possessions via turnovers.\n- Portland's 24% FT rate gave the home team a useful boost by getting them to the stripe at a healthy clip.\n- Despite the win, Portland's 53% eFG was only a mild drag, as the home team didn't shoot it especially efficiently."
+    },
+    "0022601202": {
+      "generated_at": "2026-12-05T06:00:48.566086",
+      "model": "gpt-5.4",
+      "eight_factors": "- Philadelphia's frigid 45% eFG was the game's biggest swing, leaving the visitors struggling to generate efficient offense.\n- At a dismal 15% OREB, Philadelphia created almost no second-chance opportunities for itself.\n- Atlanta shot an efficient 57% eFG, a major driver of the home win.\n- Philadelphia protected the ball well at 90% ball handling, keeping possessions secure and denying Atlanta extra turnover chances.\n- Atlanta's 29% OREB added useful second-chance opportunities that helped separate the game.\n- Getting to the stripe was a bright spot for Philadelphia in defeat, as a 26% FT rate wasn't enough to overcome the larger deficits elsewhere."
+    },
+    "0022601203": {
+      "generated_at": "2026-12-05T06:00:56.405028",
+      "model": "gpt-5.4",
+      "eight_factors": "- San Antonio's elite 60% eFG was the game's biggest driver, powering the road win with highly efficient shooting.\n- Protecting the ball at a dominant 93% clip, San Antonio denied Dallas extra possessions and gave its offense full runway.\n- Dallas protected the ball well at 90% ball handling, a bright spot that kept the home side competitive in defeat.\n- The Mavericks crashed the offensive glass at 32% OREB, creating a steady stream of second-chance opportunities for themselves.\n- At just 17% OREB, San Antonio generated very few second-chance chances for itself, a weakness that helped Dallas stay within reach.\n- Dallas shot a shaky 53% eFG, and that inefficient scoring profile worked against the home team.\n- Living at the stripe with a 26% FT rate, San Antonio added another smaller edge that supported the win."
     }
   },
   "decomposition_model_id": "json_contributions"
