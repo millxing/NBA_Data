@@ -1,10 +1,10 @@
 {
   "season": "2026-27",
   "phase": "regular",
-  "generated_at_utc": "2026-12-04T11:00:34.619675+00:00",
+  "generated_at_utc": "2026-12-05T11:00:26.064216+00:00",
   "input_dir": "/Users/robschoen/Dropbox/CC/NBA_Data/PBPdata/game_states/regular/2026-27",
   "source": "parquet",
-  "games_processed": 324,
+  "games_processed": 327,
   "games_missing_win_prob": 0,
   "games": [
     {
@@ -4838,6 +4838,21 @@
       "max_home_win_prob": 1.0
     },
     {
+      "game_id": "0022600337",
+      "game_date": "2026-12-03",
+      "game_type": "regular_season",
+      "home_team": "MIA",
+      "road_team": "WAS",
+      "home_score": 125,
+      "road_score": 121,
+      "winner": "home",
+      "excitement_factor": 3.3233862296706036,
+      "comeback_factor": 0.9311888899075003,
+      "possession_changes": 213,
+      "min_home_win_prob": 0.06881111009249975,
+      "max_home_win_prob": 1.0
+    },
+    {
       "game_id": "0022600338",
       "game_date": "2026-12-03",
       "game_type": "regular_season",
@@ -4866,6 +4881,36 @@
       "possession_changes": 204,
       "min_home_win_prob": 0.13188749490533794,
       "max_home_win_prob": 1.0
+    },
+    {
+      "game_id": "0022601202",
+      "game_date": "2026-12-04",
+      "game_type": "regular_season",
+      "home_team": "ATL",
+      "road_team": "PHI",
+      "home_score": 107,
+      "road_score": 98,
+      "winner": "home",
+      "excitement_factor": 2.8151572151121447,
+      "comeback_factor": 0.9145752106285168,
+      "possession_changes": 192,
+      "min_home_win_prob": 0.08542478937148322,
+      "max_home_win_prob": 1.0
+    },
+    {
+      "game_id": "0022601203",
+      "game_date": "2026-12-04",
+      "game_type": "regular_season",
+      "home_team": "DAL",
+      "road_team": "SAS",
+      "home_score": 122,
+      "road_score": 129,
+      "winner": "road",
+      "excitement_factor": 2.5452484634297505,
+      "comeback_factor": 0.5561578607150567,
+      "possession_changes": 199,
+      "min_home_win_prob": 0.0,
+      "max_home_win_prob": 0.5561578607150567
     }
   ]
 }
