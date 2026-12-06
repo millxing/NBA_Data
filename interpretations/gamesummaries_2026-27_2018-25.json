@@ -1636,6 +1636,16 @@
       "generated_at": "2026-12-05T06:00:56.405028",
       "model": "gpt-5.4",
       "eight_factors": "- San Antonio's elite 60% eFG was the game's biggest driver, powering the road win with highly efficient shooting.\n- Protecting the ball at a dominant 93% clip, San Antonio denied Dallas extra possessions and gave its offense full runway.\n- Dallas protected the ball well at 90% ball handling, a bright spot that kept the home side competitive in defeat.\n- The Mavericks crashed the offensive glass at 32% OREB, creating a steady stream of second-chance opportunities for themselves.\n- At just 17% OREB, San Antonio generated very few second-chance chances for itself, a weakness that helped Dallas stay within reach.\n- Dallas shot a shaky 53% eFG, and that inefficient scoring profile worked against the home team.\n- Living at the stripe with a 26% FT rate, San Antonio added another smaller edge that supported the win."
+    },
+    "0022601201": {
+      "generated_at": "2026-12-06T06:00:50.768893",
+      "model": "gpt-5.4",
+      "eight_factors": "- Boston's elite 60% eFG was the game's biggest driver, powering the visitors' offense in a decisive road win.\n- Detroit protected the ball at a clean 90% ball-handling rate, a bright spot in defeat that kept possessions secure.\n- Boston's sloppy 82% ball handling gifted Detroit extra possessions via turnovers, but it wasn't enough to swing the result.\n- Crashing the offensive glass at 32% OREB, Boston created a steady stream of second-chance opportunities for itself.\n- Second-chance looks were scarce for Detroit, whose 19% OREB left little extra offense on its own misses.\n- Detroit rarely got to the stripe, posting an anemic 12% FT rate in a clear offensive drag."
+    },
+    "0022601204": {
+      "generated_at": "2026-12-06T06:00:54.975914",
+      "model": "gpt-5.4",
+      "eight_factors": "- Portland's frigid 44% eFG was the game's biggest swing, a shooting collapse that undercut the home offense in a 14-point loss.\n- Clean 89% ball handling was a bright spot for Portland, helping the home side avoid empty possessions, but it wasn't enough to overcome everything else.\n- Portland almost never got to the stripe, posting an anemic 5% free-throw rate that further dragged down the offense.\n- Memphis's 52% eFG wasn't overwhelming, but it was efficient enough to keep the visitors in control.\n- At 21% OREB, Portland generated few second-chance opportunities for itself.\n- Memphis crashed the offensive glass at 26% OREB, creating extra chances for itself that helped sustain the road win.\n- The visitors also struggled to draw fouls, with a shaky 15% free-throw rate giving Portland one of its few small edges."
     }
   },
   "decomposition_model_id": "json_contributions"
