@@ -1681,6 +1681,26 @@
       "generated_at": "2026-12-07T06:01:45.203795",
       "model": "gpt-5.4",
       "eight_factors": "- Denver protected the ball at an elite 91% ball-handling rate, keeping possessions secure and denying Sacramento extra opportunities.\n- Efficient shot-making powered Denver, with a 58% eFG giving the home side one of the game\u2019s biggest four-factor boosts.\n- Sacramento\u2019s shaky 51% eFG helped tilt this one toward Denver, as the visitors never found enough shooting efficiency.\n- At just an 11% FT rate, Denver rarely got to the stripe, a clear area that worked against them despite the win.\n- Sacramento also struggled to draw fouls, posting an anemic 14% FT rate that further limited the visitors\u2019 offense."
+    },
+    "0022601212": {
+      "generated_at": "2026-12-08T06:01:14.350398",
+      "model": "gpt-5.4",
+      "eight_factors": "- Indiana's blistering 71% eFG was the game's overwhelming driver, powering the home side's runaway offensive night.\n- Miami's frigid 50% eFG gave the visitors little shooting juice and further tilted the game toward Indiana.\n- Miami crashed the offensive glass at 32% OREB, a bright spot in defeat that created second-chance opportunities for itself.\n- Indiana's 30% OREB added another layer to the rout, with the Pacers generating plenty of second-chance looks for themselves.\n- Ball security was one of Miami's bigger problems: 84% ball handling meant sloppy possessions and extra giveaways that fed Indiana.\n- Even in a lopsided win, Indiana's shaky 83% ball handling was one area that gifted Miami some extra possessions.\n- Indiana also lived at the line with a 30% free-throw rate, adding efficient points to an already dominant scoring profile."
+    },
+    "0022601213": {
+      "generated_at": "2026-12-08T06:01:20.063167",
+      "model": "gpt-5.4",
+      "eight_factors": "- Charlotte's dominant 48% offensive rebound rate was a major reason they stayed in it, repeatedly creating second-chance opportunities for themselves in defeat.\n- Shooting was the game\u2019s clearest separator: Charlotte managed a frigid 46% eFG, a miss-heavy night that swung heavily toward Toronto.\n- Toronto crashed the offensive glass at a dominant 41% clip, generating a steady stream of extra chances for itself.\n- Ball security also tilted homeward, with Charlotte's shaky 81% ball handling gifting Toronto extra possessions via turnovers.\n- Toronto's own ball handling was a problem despite the win, as an anemic 81% mark handed Charlotte extra possessions and kept the visitors competitive.\n- Toronto shot an efficient 56% eFG, a meaningful offensive boost that helped carry the home side.\n- Charlotte lived at the line with a strong 34% free-throw rate, a bright spot in defeat that wasn't enough to overcome the other four-factor deficits."
+    },
+    "0022601214": {
+      "generated_at": "2026-12-08T06:01:26.063857",
+      "model": "gpt-5.4",
+      "eight_factors": "- Chicago's shaky 49% eFG was the game's biggest drag, and the home side never found enough shooting efficiency to keep pace.\n- Ball security was another major problem for Chicago, whose 81% ball handling gifted Brooklyn too many extra possessions.\n- Brooklyn shot an efficient 58% eFG, a central driver of the runaway road win.\n- Just as damaging, Brooklyn's sloppy 81% ball handling was a rare area that helped Chicago, though it wasn't nearly enough to change the result.\n- On the glass, Brooklyn's 32% OREB created a steady stream of second-chance opportunities for the visitors.\n- Chicago's 20% OREB left the home team with very few second-chance chances of its own.\n- Brooklyn also lived at the stripe with a 28% FT rate, adding to the pressure on Chicago's defense.\n- Chicago rarely got to the line, posting an anemic 14% FT rate in a lopsided loss."
+    },
+    "0022601215": {
+      "generated_at": "2026-12-08T06:01:31.153530",
+      "model": "gpt-5.4",
+      "eight_factors": "- Golden State's frigid 48% eFG should have swung this toward New Orleans, but the Warriors escaped anyway despite a major shooting deficit.\n- On the glass, Golden State generated a flood of second-chance opportunities for itself with a dominant 38% OREB, a pivotal edge in a one-point road win.\n- New Orleans managed just 11% OREB, leaving the home side with almost no second-chance opportunities for itself.\n- Clean 90% ball handling from New Orleans kept possessions secure and denied Golden State extra opportunities, a major reason the Pelicans stayed in front of the margins elsewhere.\n- Getting to the stripe was a bright spot in defeat for Golden State, which posted a strong 27% free-throw rate.\n- New Orleans also lived at the line with a 28% free-throw rate, but that boost wasn't enough to finish the win."
     }
   },
   "decomposition_model_id": "json_contributions"
