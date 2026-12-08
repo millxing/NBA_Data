@@ -62,5 +62,5 @@ nbastatsv3,2023-24,regular,PBPdata/nbastatsv3/regular/nbastatsv3_2023.parquet,59
 nbastatsv3,2024-25,playoffs,PBPdata/nbastatsv3/playoffs/nbastatsv3_po_2024.parquet,44786,90,f9f96ed669b29347bb18b71b10d7011e708e5fb7486c5fb8c5ec275eac3aca75,2026-02-25T09:05:20
 nbastatsv3,2024-25,regular,PBPdata/nbastatsv3/regular/nbastatsv3_2024.parquet,607027,1231,e51bb3d5716a7094e59600fe4aa21edd58f2e346a340f56a09e6af2f7e877e9e,2026-03-02T07:29:12
 nbastatsv3,2025-26,playoffs,PBPdata/nbastatsv3/playoffs/nbastatsv3_po_2025.parquet,46394,91,3bc66442715255ebdad60fa6ab2a43ec07423530ceca55560eb7c4457b7bf009,2026-06-25T06:01:27
-nbastatsv3,2025-26,regular,PBPdata/nbastatsv3/regular/nbastatsv3_2025.parquet,680834,1231,7fcce2f7f8a0464edba98b28d3902a1be4b576304793f05f7c554361ad10480e,2026-06-25T06:01:27
-nbastatsv3,2026-27,regular,PBPdata/nbastatsv3/regular/nbastatsv3_2026.parquet,172683,336,2d4f9361db30aea19808e2ccb88f8f5d7c0d132f4b654a8cfe90025e40887cb3,2026-12-07T06:00:42
+nbastatsv3,2025-26,regular,PBPdata/nbastatsv3/regular/nbastatsv3_2025.parquet,622405,1231,530fc48e4301419016c3bb40d10e7d364459345c3e795472eb6cffbe3467f633,2026-12-07T11:47:02
+nbastatsv3,2026-27,regular,PBPdata/nbastatsv3/regular/nbastatsv3_2026.parquet,174805,340,832036cbd073c41051d09ef7dc6b75001bd24929c8a391fd7f333fd68c7c7e41,2026-12-08T06:00:31
