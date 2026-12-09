@@ -1,7 +1,7 @@
 {
   "season": "2025-26",
   "data_scope": "clutch",
-  "generated_at": "2026-12-08T17:34:03",
+  "generated_at": "2026-12-09T13:23:26",
   "games": [
     {
       "game_id": "0022500001",
@@ -90290,7 +90290,7 @@
           "OT": 0,
           "Total": 114,
           "Minutes": 18,
-          "Possessions": 9
+          "Possessions": 8
         },
         "home": {
           "Q1": 33,
@@ -90300,22 +90300,22 @@
           "OT": 0,
           "Total": 110,
           "Minutes": 18,
-          "Possessions": 11
+          "Possessions": 10
         }
       },
       "factors": {
         "road": [
           {
             "factor": "Shooting (eFG%)",
-            "contribution": -53.7,
-            "value": 90.0,
-            "vs_avg": 36.1
+            "contribution": -87.1,
+            "value": 112.5,
+            "vs_avg": 58.6
           },
           {
             "factor": "Ball Handling",
-            "contribution": 9.7,
-            "value": 77.8,
-            "vs_avg": -8.2
+            "contribution": 13.0,
+            "value": 75.0,
+            "vs_avg": -11.0
           },
           {
             "factor": "Off Rebounding",
@@ -90325,9 +90325,9 @@
           },
           {
             "factor": "Free Throw Rate",
-            "contribution": -10.3,
-            "value": 60.0,
-            "vs_avg": 39.9
+            "contribution": -14.1,
+            "value": 75.0,
+            "vs_avg": 54.9
           }
         ],
         "home": [
@@ -90339,9 +90339,9 @@
           },
           {
             "factor": "Ball Handling",
-            "contribution": 5.8,
-            "value": 90.9,
-            "vs_avg": 4.9
+            "contribution": 4.7,
+            "value": 90.0,
+            "vs_avg": 4.0
           },
           {
             "factor": "Off Rebounding",
@@ -90361,45 +90361,45 @@
         "road": [
           {
             "metric": "Offensive Rating",
-            "value": 133.3,
-            "vs_avg": 20.8
+            "value": 150.0,
+            "vs_avg": 37.5
           },
           {
             "metric": "Defensive Rating",
-            "value": 90.9,
-            "vs_avg": -21.6
+            "value": 100.0,
+            "vs_avg": -12.5
           },
           {
             "metric": "Net Rating",
-            "value": 42.4,
-            "vs_avg": 42.4
+            "value": 50.0,
+            "vs_avg": 50.0
           },
           {
             "metric": "Pace",
-            "value": 133.3,
-            "vs_avg": 33.5
+            "value": 120.0,
+            "vs_avg": 20.2
           }
         ],
         "home": [
           {
             "metric": "Offensive Rating",
-            "value": 90.9,
-            "vs_avg": -21.6
+            "value": 100.0,
+            "vs_avg": -12.5
           },
           {
             "metric": "Defensive Rating",
-            "value": 133.3,
-            "vs_avg": 20.8
+            "value": 150.0,
+            "vs_avg": 37.5
           },
           {
             "metric": "Net Rating",
-            "value": -42.4,
-            "vs_avg": -42.4
+            "value": -50.0,
+            "vs_avg": -50.0
           },
           {
             "metric": "Pace",
-            "value": 133.3,
-            "vs_avg": 33.5
+            "value": 120.0,
+            "vs_avg": 20.2
           }
         ]
       },
@@ -91755,9 +91755,9 @@
           },
           {
             "factor": "Ball Handling",
-            "contribution": 3.4,
-            "value": 88.9,
-            "vs_avg": 2.9
+            "contribution": 16.5,
+            "value": 100.0,
+            "vs_avg": 14.0
           },
           {
             "factor": "Off Rebounding",
@@ -96839,7 +96839,7 @@
           "OT": 0,
           "Total": 94,
           "Minutes": 24,
-          "Possessions": 13
+          "Possessions": 12
         },
         "home": {
           "Q1": 23,
@@ -96849,7 +96849,7 @@
           "OT": 0,
           "Total": 90,
           "Minutes": 24,
-          "Possessions": 13
+          "Possessions": 12
         }
       },
       "factors": {
@@ -96862,9 +96862,9 @@
           },
           {
             "factor": "Ball Handling",
-            "contribution": 1.6,
-            "value": 84.6,
-            "vs_avg": -1.4
+            "contribution": 3.2,
+            "value": 83.3,
+            "vs_avg": -2.7
           },
           {
             "factor": "Off Rebounding",
@@ -96882,9 +96882,9 @@
         "home": [
           {
             "factor": "Shooting (eFG%)",
-            "contribution": -45.7,
-            "value": 23.1,
-            "vs_avg": -30.7
+            "contribution": -42.8,
+            "value": 25.0,
+            "vs_avg": -28.8
           },
           {
             "factor": "Ball Handling",
@@ -96894,15 +96894,15 @@
           },
           {
             "factor": "Off Rebounding",
-            "contribution": -3.0,
-            "value": 18.2,
-            "vs_avg": -5.4
+            "contribution": -2.0,
+            "value": 20.0,
+            "vs_avg": -3.6
           },
           {
             "factor": "Free Throw Rate",
-            "contribution": -3.2,
-            "value": 7.7,
-            "vs_avg": -12.4
+            "contribution": -3.0,
+            "value": 8.3,
+            "vs_avg": -11.8
           }
         ]
       },
@@ -96910,45 +96910,45 @@
         "road": [
           {
             "metric": "Offensive Rating",
-            "value": 100.0,
-            "vs_avg": -12.5
+            "value": 108.3,
+            "vs_avg": -4.2
           },
           {
             "metric": "Defensive Rating",
-            "value": 53.8,
-            "vs_avg": -58.7
+            "value": 58.3,
+            "vs_avg": -54.2
           },
           {
             "metric": "Net Rating",
-            "value": 46.2,
-            "vs_avg": 46.2
+            "value": 50.0,
+            "vs_avg": 50.0
           },
           {
             "metric": "Pace",
-            "value": 130.0,
-            "vs_avg": 30.3
+            "value": 120.0,
+            "vs_avg": 20.3
           }
         ],
         "home": [
           {
             "metric": "Offensive Rating",
-            "value": 53.8,
-            "vs_avg": -58.7
+            "value": 58.3,
+            "vs_avg": -54.2
           },
           {
             "metric": "Defensive Rating",
-            "value": 100.0,
-            "vs_avg": -12.5
+            "value": 108.3,
+            "vs_avg": -4.2
           },
           {
             "metric": "Net Rating",
-            "value": -46.2,
-            "vs_avg": -46.2
+            "value": -50.0,
+            "vs_avg": -50.0
           },
           {
             "metric": "Pace",
-            "value": 130.0,
-            "vs_avg": 30.3
+            "value": 120.0,
+            "vs_avg": 20.3
           }
         ]
       },
