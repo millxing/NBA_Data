@@ -1701,6 +1701,16 @@
       "generated_at": "2026-12-08T06:01:31.153530",
       "model": "gpt-5.4",
       "eight_factors": "- Golden State's frigid 48% eFG should have swung this toward New Orleans, but the Warriors escaped anyway despite a major shooting deficit.\n- On the glass, Golden State generated a flood of second-chance opportunities for itself with a dominant 38% OREB, a pivotal edge in a one-point road win.\n- New Orleans managed just 11% OREB, leaving the home side with almost no second-chance opportunities for itself.\n- Clean 90% ball handling from New Orleans kept possessions secure and denied Golden State extra opportunities, a major reason the Pelicans stayed in front of the margins elsewhere.\n- Getting to the stripe was a bright spot in defeat for Golden State, which posted a strong 27% free-throw rate.\n- New Orleans also lived at the line with a 28% free-throw rate, but that boost wasn't enough to finish the win."
+    },
+    "0022601229": {
+      "generated_at": "2026-12-09T06:00:56.452199",
+      "model": "gpt-5.4",
+      "eight_factors": "- Atlanta's frigid 44% eFG was the game's biggest swing, leaving the home side without enough shooting efficiency to keep pace.\n- On the glass, Boston generated almost no second-chance offense for itself, posting just an 18% OREB that quietly helped Atlanta.\n- Turnovers also hurt Atlanta: its 83% ball handling gifted Boston extra possessions and deepened the home team's offensive issues.\n- Boston's efficient 56% eFG provided a major lift in the road win, giving the visitors the shot-making needed to separate.\n- Atlanta's 27% OREB was a bright spot in defeat, creating some second-chance opportunities that kept them from falling further behind early."
+    },
+    "0022601230": {
+      "generated_at": "2026-12-09T06:01:03.274688",
+      "model": "gpt-5.4",
+      "eight_factors": "- Shooting was the game\u2019s defining swing: Memphis went a frigid 43% eFG, and that offensive collapse drove much of the home side\u2019s defeat.\n- San Antonio\u2019s shaky 48% eFG was a bright spot for Memphis, but it wasn\u2019t nearly enough to offset the rest of the damage.\n- At a 30% OREB, Memphis consistently reclaimed its own misses and created second-chance opportunities for itself, a rare plus in defeat.\n- San Antonio lived at the line with a 30% free-throw rate, a key road-team advantage in the win.\n- Cleaner possession control also tilted toward San Antonio, whose 88% ball handling kept turnovers in check and denied Memphis extra chances.\n- Memphis rarely got to the stripe, posting an anemic 14% free-throw rate.\n- Ball security hurt the home team as well, with Memphis managing just 85% ball handling and coughing up extra possessions.\n- The visitors also added value on the offensive glass, turning a 27% OREB into more second-chance opportunities for themselves."
     }
   },
   "decomposition_model_id": "json_contributions"
