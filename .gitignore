@@ -5,3 +5,10 @@ PBPdata/winprob_base/
 player_shots
 
 player_bios/*.xlsx
+
+# Game-state files are GitHub Release files (tag game-states), not git files (2026-12-10).
+# Upload with GLA: python -m backend.admin.cli publish-game-states
+PBPdata/game_states/
+# Local backup copies of raw PBP files
+PBPdata/**/*_pre_*.parquet
+.DS_Store
