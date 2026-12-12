@@ -1776,6 +1776,11 @@
       "generated_at": "2026-12-11T06:03:02.325205",
       "model": "gpt-5.4",
       "eight_factors": "- Ball security was the biggest swing: Charlotte's shaky 81% ball handling gifted New York extra possessions via turnovers.\n- Clean 90% ball handling from New York kept possessions secure and denied Charlotte extra opportunities.\n- Charlotte's efficient 57% eFG was a bright spot in defeat and helped keep them in range.\n- New York matched that with efficient shooting of its own at 57% eFG, a major driver of the road win.\n- Crashing the offensive glass at 31% OREB, Charlotte created valuable second-chance opportunities for itself, but it wasn't enough to overcome the turnover gap.\n- Charlotte also lived at the line with a 27% FT rate, another positive in defeat.\n- On the other side, New York's 27% OREB generated extra chances for itself and added to its offensive control.\n- A 26% FT rate gave New York steady trips to the stripe as it built separation."
+    },
+    "0062600001": {
+      "generated_at": "2026-12-12T06:00:56.653448",
+      "model": "gpt-5.4",
+      "eight_factors": "- Boston's frigid 42% eFG kept San Antonio within reach, but it wasn't enough to prevent the road win.\n- San Antonio shot just 48% eFG, and that cold scoring night was the biggest driver of its loss.\n- Clean Boston ball handling at 94% denied San Antonio extra possessions and gave the visitors a major stability edge.\n- At a dismal 12% OREB, San Antonio generated almost no second-chance opportunities for itself.\n- Boston rarely got to the stripe, posting an anemic 11% free-throw rate.\n- San Antonio also struggled to draw fouls, managing only an 11% free-throw rate.\n- Boston's 29% OREB created useful second-chance opportunities for the visitors."
     }
   },
   "decomposition_model_id": "json_contributions"
