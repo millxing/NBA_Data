@@ -1821,6 +1821,36 @@
       "generated_at": "2026-12-13T06:01:57.530382",
       "model": "gpt-5.4",
       "eight_factors": "- Denver's elite 64% eFG was the game's biggest driver, powering the road win with highly efficient shooting.\n- Utah's shaky 81% ball handling hurt badly, as turnovers gifted Denver extra possessions.\n- Denver protected the ball at a pristine 91% ball-handling mark, denying Utah extra opportunities and reinforcing the win.\n- A dismal 15% OREB left Denver with almost no second-chance opportunities for itself, one of the few areas that favored Utah.\n- Crashing the offensive glass at 30% OREB, Utah created a steady stream of second-chance chances, a bright spot in defeat.\n- Utah's 56% eFG kept the home side competitive for stretches, but it wasn't enough to overcome Denver's offensive firepower.\n- Denver also lived at the line with a 26% FT rate, adding another supporting edge to its offensive control."
+    },
+    "0022600352": {
+      "generated_at": "2026-12-14T06:01:23.304649",
+      "model": "gpt-5.4",
+      "eight_factors": "- Chicago's elite 62% eFG was the game's biggest driver, powering the home side to its most meaningful four-factor advantage.\n- Ball security was Houston's best path in defeat: Chicago's shaky 80% ball handling gifted the visitors extra possessions via turnovers.\n- Houston's 52% eFG wasn't enough to swing the result, but its shooting efficiency kept the road team competitive.\n- At a dismal 13% FT rate, Houston rarely got to the stripe, a miss that worked in Chicago's favor.\n- Chicago also struggled to generate free throws, posting just a 15% FT rate."
+    },
+    "0022600351": {
+      "generated_at": "2026-12-14T06:01:30.569670",
+      "model": "gpt-5.4",
+      "eight_factors": "- Indiana's 35% offensive rebound rate was the biggest swing, creating a steady stream of second-chance opportunities for the home side.\n- Detroit's dismal 83% ball handling gifted Indiana extra possessions via turnovers and put the visitors on the back foot.\n- Living at the line was a major bright spot for Detroit in defeat, as a 32% free-throw rate helped keep the offense afloat.\n- Indiana protected the ball at an 87% ball-handling clip, keeping possessions secure and limiting self-inflicted damage.\n- At a 53% eFG, Detroit shot efficiently enough to stay within reach for stretches, but it wasn't enough to overcome the other margins.\n- Indiana's 25% free-throw rate added useful scoring pressure by getting the home team to the stripe regularly.\n- Despite the win, Indiana's 53% eFG was a relatively modest mark and not a major driver of the result."
+    },
+    "0022600354": {
+      "generated_at": "2026-12-14T06:01:39.479438",
+      "model": "gpt-5.4",
+      "eight_factors": "- Sacramento's frigid 51% eFG was the game's biggest four-factor swing, a central reason the home side fell behind.\n- Ball security also hurt Sacramento: an 83% ball-handling mark led to too many turnovers and gifted New Orleans extra possessions.\n- On the glass, Sacramento generated almost no second-chance offense for itself, managing just 18% OREB.\n- New Orleans' inability to rebound its own misses, an 19% OREB, was a bright spot for Sacramento in defeat.\n- Living at the line mattered for New Orleans, which posted a 30% FT rate and kept pressure on with frequent trips to the stripe.\n- Sacramento's 27% FT rate was one area that kept the home team competitive, even if it wasn't enough to change the result.\n- Efficient enough shooting from New Orleans, at 55% eFG, added to the road win.\n- Steady 87% ball handling from New Orleans helped preserve possessions and avoid giving Sacramento easy extra chances."
+    },
+    "0022600349": {
+      "generated_at": "2026-12-14T06:01:44.788558",
+      "model": "gpt-5.4",
+      "eight_factors": "- Brooklyn's shaky 79% ball handling was the game's biggest swing, as turnovers gifted Boston extra possessions.\n- Boston shot an efficient 59% eFG, a major driver of the road win.\n- The Celtics' sloppy 83% ball handling was a bright spot for Brooklyn, handing the home side extra possessions in defeat.\n- Brooklyn's 27% OREB kept them competitive by creating second-chance opportunities for themselves.\n- At a shaky 21% OREB, Boston generated few second-chance opportunities for itself.\n- Brooklyn also found some offense at the stripe, posting a strong 24% free-throw rate in a losing effort."
+    },
+    "0022600350": {
+      "generated_at": "2026-12-14T06:01:51.833777",
+      "model": "gpt-5.4",
+      "eight_factors": "- Toronto's frigid 44% eFG was the biggest swing in Oklahoma City's favor, with the visitors struggling to convert efficiently from the field.\n- Oklahoma City protected the ball at an elite 91% ball-handling rate, keeping possessions secure and denying Toronto extra opportunities.\n- Toronto crashed the offensive glass at a strong 33% OREB, creating a steady stream of second-chance opportunities for itself, but it wasn't enough to overcome the loss.\n- Getting little from its own misses hurt Oklahoma City, as an 18% OREB left the home side short on second-chance chances.\n- Oklahoma City lived at the line with a 34% FT rate, a key scoring boost in the six-point win.\n- Toronto's clean 88% ball handling kept the visitors competitive by limiting turnovers and preserving possessions.\n- At a 29% FT rate, Toronto still got to the stripe often enough to remain within striking distance.\n- Despite the win, Oklahoma City's 53% eFG was only a modest drag, with the home team not quite maximizing its shooting efficiency."
+    },
+    "0022600353": {
+      "generated_at": "2026-12-14T06:01:57.021729",
+      "model": "gpt-5.4",
+      "eight_factors": "- The Clippers' dismal 14% OREB left them with almost no second-chance opportunities, a major break for San Antonio.\n- Sloppy Clippers ball handling at 82% gifted San Antonio extra possessions via turnovers and swung a key part of the game.\n- San Antonio's shaky 20% OREB limited its own second-chance opportunities and was a clear drag in an otherwise winning effort.\n- Despite the win, San Antonio's 52% eFG was a weak spot, as the home side shot inefficiently enough for that factor to lean toward Los Angeles.\n- At just a 14% FT rate, the Clippers rarely got to the stripe, another road-side weakness that helped San Antonio close out the five-point win."
     }
   },
   "decomposition_model_id": "json_contributions"
