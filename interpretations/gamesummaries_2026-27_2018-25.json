@@ -1906,6 +1906,16 @@
       "generated_at": "2026-12-15T06:02:38.751640",
       "model": "gpt-5.4",
       "eight_factors": "- Utah's dismal 12% offensive rebound rate left the home side with almost no second-chance opportunities, a major swing in a four-point loss.\n- Minnesota crashed the offensive glass at a dominant 33% clip, generating a steady stream of extra chances for itself.\n- Efficient shooting traveled for Minnesota, which posted a 57% eFG and turned that shot-making into a key driver of the win.\n- Sloppy Minnesota ball handling was a bright spot for Utah in defeat, as the visitors' 83% mark gifted the home team extra possessions via turnovers.\n- Utah's 56% eFG kept the game tight, but it wasn't enough to overcome the bigger swings elsewhere."
+    },
+    "0022600367": {
+      "generated_at": "2026-12-16T06:01:06.052845",
+      "model": "gpt-5.4",
+      "eight_factors": "- Portland's frigid 50% eFG was a central reason they came up short.\n- Denver lived at the line with a 47% FT rate, a major driver of the road win.\n- Portland crashed the offensive glass at 32% OREB, a bright spot that kept them in the game.\n- Denver's efficient 57% eFG helped power its offense throughout the night.\n- Portland's sloppy 83% ball handling gifted Denver extra possessions via turnovers.\n- At just 17% OREB, Denver generated very few second-chance opportunities for itself.\n- Portland got to the stripe frequently, posting a strong 34% FT rate, but it wasn't enough to overcome the other deficits.\n- Denver's shaky 85% ball handling gave Portland some extra possessions, though the visitors still controlled the result."
+    },
+    "0022600366": {
+      "generated_at": "2026-12-16T06:01:12.809273",
+      "model": "gpt-5.4",
+      "eight_factors": "- San Antonio's clean 92% ball handling was a game-driving edge, as the visitors protected the ball and denied Cleveland extra possessions.\n- Cleveland lived at the line with a 36% free-throw rate, a major bright spot that kept the home side in it despite the loss.\n- Cleveland's sloppy 83% ball handling hurt badly, gifting San Antonio extra possessions via turnovers.\n- At 52% eFG, San Antonio shot efficiently enough to keep pressure on Cleveland throughout the win.\n- San Antonio's 26% free-throw rate added support, with the visitors drawing fouls and getting to the stripe at a healthy clip.\n- Cleveland's 55% eFG was an efficient showing and another bright spot in defeat.\n- Second-chance opportunities were limited for Cleveland, whose 21% OREB left them with little extra offense on their own misses."
     }
   },
   "decomposition_model_id": "json_contributions"
