@@ -1981,6 +1981,21 @@
       "generated_at": "2026-12-17T06:02:54.420125",
       "model": "gpt-5.4",
       "eight_factors": "- Cleveland's elite 63% eFG was the game's defining driver, fueling the road blowout.\n- Orlando's 30% OREB was a bright spot in defeat, creating a steady stream of second-chance opportunities for itself.\n- Cleveland also crashed the offensive glass at 29% OREB, adding extra chances that helped sustain the margin.\n- Orlando's shaky 84% ball handling hurt, as turnovers gifted Cleveland extra possessions.\n- Cleveland lived at the line at a 24% FT rate, another supporting edge in the road win.\n- Orlando's 55% eFG kept the home side afloat for stretches, but it wasn't enough to overcome Cleveland's firepower."
+    },
+    "0022600383": {
+      "generated_at": "2026-12-18T06:01:13.711053",
+      "model": "gpt-5.4",
+      "eight_factors": "- Atlanta's dominant 34% OREB was a major driver, creating a steady stream of second-chance opportunities for the visitors.\n- Denver's shaky 83% ball handling hurt badly, as turnovers gifted Atlanta extra possessions.\n- On the glass, Denver managed only 20% OREB, leaving the home side with few second-chance looks of its own.\n- Despite the win, Atlanta shot a modest 51% eFG; that inefficiency kept Denver within reach rather than putting the game away early."
+    },
+    "0022600381": {
+      "generated_at": "2026-12-18T06:01:18.835816",
+      "model": "gpt-5.4",
+      "eight_factors": "- Portland's sloppy 80% ball handling gifted Indiana extra possessions via turnovers, a major opening the home side couldn't fully cash in.\n- Indiana shot a frigid 50% eFG, and that inefficiency was the clearest driver of its offensive struggles.\n- Portland crashed the offensive glass at 32% OREB, creating a steady stream of second-chance opportunities for itself.\n- At 57% eFG, Portland's efficient shooting was a central pillar of the road win.\n- Another boost for Indiana came from Portland's low 14% FT rate, which reflected how rarely the visitors got to the stripe.\n- Indiana's 87% ball handling was a bright spot in defeat, as the home team largely kept its possessions secure."
+    },
+    "0022600382": {
+      "generated_at": "2026-12-18T06:01:24.598190",
+      "model": "gpt-5.4",
+      "eight_factors": "- Dallas crushed the offensive glass at 44% OREB, generating a steady stream of second-chance opportunities for itself and nearly stealing the game.\n- Philadelphia protected the ball with elite 91% ball handling, keeping its possessions intact in a three-point win.\n- Dallas' sloppy 80% ball handling gifted Philadelphia extra possessions via turnovers.\n- Second-chance offense was scarce for Philadelphia at just 17% OREB, a major drag they had to overcome.\n- Philadelphia shot an efficient 56% eFG, a key scoring driver in the home win.\n- At 14% FT rate, Dallas rarely got to the stripe, which tilted things toward Philadelphia.\n- Dallas shot a modest 52% eFG, and that lack of shooting punch helped Philadelphia survive.\n- Philadelphia's 25% FT rate gave the home side a useful boost by getting to the line consistently."
     }
   },
   "decomposition_model_id": "json_contributions"
