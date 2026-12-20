@@ -2056,6 +2056,26 @@
       "generated_at": "2026-12-19T06:02:47.846671",
       "model": "gpt-5.4",
       "eight_factors": "- Los Angeles' dismal 12% OREB left the visitors with almost no second-chance opportunities, a major swing toward Miami.\n- Sloppy Clippers ball handling also fed Miami, as Los Angeles managed just 81% ball handling and repeatedly gave away possessions via turnovers.\n- Miami's own ball security was a weak spot in an otherwise winning effort, with an anemic 83% ball handling gifting Los Angeles extra possessions.\n- On the glass, Miami created extra chances for itself with a strong 27% OREB, helping build the home cushion.\n- Efficient enough from the floor, Miami shot 55% eFG and got a modest boost from its shot-making.\n- Los Angeles rarely got to the stripe, posting a shaky 15% FT rate and missing out on a key scoring source."
+    },
+    "0022600398": {
+      "generated_at": "2026-12-20T06:01:15.577195",
+      "model": "gpt-5.4",
+      "eight_factors": "- Dallas crashed the offensive glass at 36% OREB, creating a steady stream of second-chance opportunities for itself.\n- Shooting 58% eFG, Dallas found efficient offense throughout and turned that shot-making into a major driver of the win.\n- Chicago's shaky 51% eFG worked in Dallas' favor, with the visitors unable to generate enough shooting efficiency to keep pace.\n- Chicago's sloppy 84% ball handling gifted Dallas extra possessions via turnovers.\n- Getting to the line was a bright spot in defeat for Chicago, which posted a strong 28% free-throw rate.\n- At 22% OREB, Chicago generated only limited second-chance opportunities for itself.\n- Dallas added another smaller edge by drawing fouls at a 24% free-throw rate."
+    },
+    "0022600396": {
+      "generated_at": "2026-12-20T06:01:19.806370",
+      "model": "gpt-5.4",
+      "eight_factors": "- Portland dominated the offensive glass at 42% OREB, creating a steady stream of second-chance opportunities for itself.\n- Portland's sloppy 79% ball handling gifted Charlotte extra possessions via turnovers, a major bright spot for the home side in defeat.\n- Charlotte shot a frigid 49% eFG, a central reason the offense lagged behind.\n- Efficient Portland shooting also traveled, with a 58% eFG helping power the road win.\n- Second-chance looks were scarce for Charlotte at 18% OREB, leaving the home team with little extra offense off its own misses.\n- Charlotte protected the ball well with 89% ball handling, keeping possessions secure and helping keep the game within reach."
+    },
+    "0022600397": {
+      "generated_at": "2026-12-20T06:01:24.018674",
+      "model": "gpt-5.4",
+      "eight_factors": "- Orlando's frigid 45% eFG was the biggest four-factor swing, leaving the visitors unable to score efficiently.\n- Atlanta's clean 92% ball handling kept possessions secure and denied Orlando extra chances.\n- At a shaky 48% eFG, Atlanta struggled to shoot efficiently, a major bright spot that kept Orlando competitive in defeat.\n- Orlando crashed the offensive glass at a dominant 39% OREB, generating a steady stream of second-chance opportunities for itself, but it wasn't enough to overcome Atlanta.\n- Atlanta rarely got to the stripe, posting an anemic 11% FT rate.\n- Sloppy Orlando ball handling at 84% gifted Atlanta extra possessions via turnovers.\n- The Magic also struggled to draw fouls, managing just a 15% FT rate."
+    },
+    "0022600399": {
+      "generated_at": "2026-12-20T06:01:29.100294",
+      "model": "gpt-5.4",
+      "eight_factors": "- The Lakers lived at the line with a massive 36% free-throw rate, a central driver of the road win.\n- Sloppy Lakers ball handling was a bright spot Denver could lean on in defeat, as Los Angeles managed just 84% ball handling and gifted away extra possessions.\n- Denver's 53% eFG wasn't enough to overcome the outcome, but its shot-making still helped keep the game competitive.\n- With a 22% OREB, Los Angeles generated few second-chance opportunities for itself, another area that tilted toward Denver.\n- Efficient Lakers shooting also mattered, with Los Angeles posting a 55% eFG in support of the win.\n- Denver's shaky 85% ball handling cost it possessions and helped fuel the Lakers' edge."
     }
   },
   "decomposition_model_id": "json_contributions"
