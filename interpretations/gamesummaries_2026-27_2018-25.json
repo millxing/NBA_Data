@@ -2076,6 +2076,56 @@
       "generated_at": "2026-12-20T06:01:29.100294",
       "model": "gpt-5.4",
       "eight_factors": "- The Lakers lived at the line with a massive 36% free-throw rate, a central driver of the road win.\n- Sloppy Lakers ball handling was a bright spot Denver could lean on in defeat, as Los Angeles managed just 84% ball handling and gifted away extra possessions.\n- Denver's 53% eFG wasn't enough to overcome the outcome, but its shot-making still helped keep the game competitive.\n- With a 22% OREB, Los Angeles generated few second-chance opportunities for itself, another area that tilted toward Denver.\n- Efficient Lakers shooting also mattered, with Los Angeles posting a 55% eFG in support of the win.\n- Denver's shaky 85% ball handling cost it possessions and helped fuel the Lakers' edge."
+    },
+    "0022600405": {
+      "generated_at": "2026-12-21T06:01:50.098537",
+      "model": "gpt-5.4",
+      "eight_factors": "- Oklahoma City's 40% OREB was a major driver, as the visitors repeatedly created second-chance opportunities for themselves.\n- Atlanta's elite 33% OREB was a bright spot in defeat, generating extra chances that kept them competitive.\n- At 58% eFG, Oklahoma City shot efficiently and gave the road offense its clearest edge.\n- Oklahoma City's shaky 83% ball handling still gifted Atlanta extra possessions via turnovers, but it wasn't enough to swing the game.\n- Atlanta's 52% eFG was merely steady, and that shooting output left the home side short of what was needed.\n- Getting to the stripe was another separator for Oklahoma City, which posted a 31% FT rate and lived at the line.\n- Atlanta rarely got to the line, finishing with an anemic 14% FT rate."
+    },
+    "0022600402": {
+      "generated_at": "2026-12-21T06:01:55.506701",
+      "model": "gpt-5.4",
+      "eight_factors": "- Shooting was Memphis' defining problem: a frigid 48% eFG undercut the home offense and heavily favored Phoenix.\n- Sloppy ball security from Memphis also swung the game, as their 80% ball handling gifted Phoenix extra possessions via turnovers.\n- Phoenix crashed the offensive glass at 33% OREB, creating steady second-chance opportunities for itself.\n- A 51% eFG from Phoenix wasn't overwhelming, but it still provided a solid scoring base in the road win.\n- Memphis did find one bright spot in defeat on the offensive glass, posting a strong 30% OREB to generate extra chances for itself.\n- Phoenix protected the ball well with 87% ball handling, keeping its possessions secure and denying Memphis extra opportunities."
+    },
+    "0022600407": {
+      "generated_at": "2026-12-21T06:01:59.981417",
+      "model": "gpt-5.4",
+      "eight_factors": "- Boston's efficient 57% eFG was the biggest four-factor driver in a narrow home win.\n- Detroit protected the ball at an 89% ball-handling rate, a major reason the visitors stayed in it despite the loss.\n- Crashing the offensive glass at a 30% clip, Boston created valuable second-chance opportunities for itself.\n- Detroit's shaky 18% OREB left the visitors with very few second-chance looks.\n- Boston's loose 85% ball handling gifted Detroit extra possessions via turnovers.\n- Detroit rarely got to the stripe, posting a modest 16% free-throw rate."
+    },
+    "0022600408": {
+      "generated_at": "2026-12-21T06:02:04.072312",
+      "model": "gpt-5.4",
+      "eight_factors": "- Milwaukee's frigid 47% eFG was the game's biggest swing, leaving the home side unable to score efficiently.\n- Golden State crashed the offensive glass at 29% OREB, creating valuable second-chance opportunities for itself.\n- A clean 88% ball-handling mark was a bright spot for Milwaukee in defeat, helping them keep possessions secure.\n- Milwaukee rarely got to the stripe, posting an anemic 13% free-throw rate.\n- Golden State's shaky 85% ball handling still gifted Milwaukee some extra possessions via turnovers.\n- The visitors also drew fouls at a healthy clip, finishing with a 24% free-throw rate."
+    },
+    "0022600404": {
+      "generated_at": "2026-12-21T06:02:10.211131",
+      "model": "gpt-5.4",
+      "eight_factors": "- Sacramento's frigid 50% eFG was the biggest swing toward Miami, as the visitors simply didn't shoot efficiently enough.\n- Despite the win, Miami's own 50% eFG was a clear weakness, a shaky shooting night that Sacramento couldn't fully capitalize on.\n- Miami created offense at the stripe with a 32% free-throw rate, a major source of separation in the home win.\n- Crashing the offensive glass at 30% OREB, Miami generated valuable second-chance opportunities for itself.\n- Sacramento protected the ball well at 88% ball handling, a steady area that kept the visitors competitive but wasn't enough to overcome the loss.\n- Miami's 88% ball handling kept possessions secure and denied Sacramento easy turnover-driven opportunities.\n- At a dismal 13% free-throw rate, Sacramento rarely got to the stripe, another factor that tilted the game toward Miami.\n- Sacramento's 27% OREB gave the visitors a useful stream of second-chance chances for themselves, but it wasn't enough in defeat."
+    },
+    "0022600401": {
+      "generated_at": "2026-12-21T06:02:15.585555",
+      "model": "gpt-5.4",
+      "eight_factors": "- Toronto's frigid 48% eFG was the biggest drag on the game, and the home side had to overcome that shooting inefficiency to escape with the win.\n- Houston's 36% OREB created a steady stream of second-chance opportunities for the visitors and was a major reason this stayed tight.\n- Houston's sloppy ball handling, just 81%, gifted Toronto extra possessions via turnovers in a two-point game.\n- The road side's shaky 51% eFG also leaned Toronto's way, with Houston unable to generate enough shooting efficiency to finish the comeback.\n- Toronto found a useful boost on the offensive glass, posting a 26% OREB to create extra chances for itself."
+    },
+    "0022600400": {
+      "generated_at": "2026-12-21T06:02:21.246971",
+      "model": "gpt-5.4",
+      "eight_factors": "- Washington's sloppy 81% ball handling gifted Brooklyn a steady stream of extra possessions via turnovers, the biggest four-factor swing in a three-point game.\n- Brooklyn's own ball security was shaky as well, with 83% ball handling coughing up possessions and keeping Washington in it.\n- On the glass, Washington managed just 19% OREB, leaving the visitors with very few second-chance opportunities for themselves.\n- Brooklyn shot an efficient 56% eFG, a key boost in a game they narrowly survived.\n- The Nets rarely got to the stripe, posting an anemic 12% FT rate and leaving points on the table.\n- Washington's 53% eFG was a bright spot in defeat, keeping the offense afloat even if it wasn't enough to steal the win.\n- Washington lived at the line with a 28% FT rate, a useful edge that helped keep the pressure on Brooklyn."
+    },
+    "0022600403": {
+      "generated_at": "2026-12-21T06:02:25.280989",
+      "model": "gpt-5.4",
+      "eight_factors": "- Cleveland's elite 60% eFG was the biggest driver of the home win, with their shot-making carrying the offense.\n- Utah crashed the offensive glass at 36% OREB, creating a steady stream of second-chance opportunities for itself and keeping the visitors in it.\n- Cleveland generated almost no second-chance offense of its own, managing just 15% OREB.\n- Getting to the stripe mattered for Cleveland as well, as a 30% FT rate gave the home side another key scoring lift."
+    },
+    "0022600409": {
+      "generated_at": "2026-12-21T06:02:31.853616",
+      "model": "gpt-5.4",
+      "eight_factors": "- Indiana's elite 60% eFG was the biggest driver of the road win, with their shot-making proving too much for Los Angeles to offset.\n- Ball security traveled for Indiana as well: 92% ball handling kept possessions intact and denied Los Angeles extra opportunities.\n- Los Angeles was efficient in its own right, posting a strong 58% eFG that kept the home side competitive in defeat.\n- Clean handles were a bright spot for Los Angeles, whose 91% ball handling helped them stay organized offensively, but it wasn't enough to overcome Indiana.\n- Indiana also crashed the offensive glass at a dominant 35% OREB, creating a steady stream of second-chance opportunities for itself.\n- Los Angeles generated some extra looks with a 28% OREB, a useful edge that still couldn't swing the result.\n- The home side rarely got to the stripe, and that anemic 14% FT rate left Los Angeles short on easy points."
+    },
+    "0022600406": {
+      "generated_at": "2026-12-21T06:02:36.917670",
+      "model": "gpt-5.4",
+      "eight_factors": "- New Orleans shot a frigid 44% eFG, the game\u2019s biggest four-factor swing against the home side.\n- San Antonio\u2019s 47% eFG was still shaky, but New Orleans benefited from the visitors\u2019 inefficient shooting and kept that piece from becoming a runaway separator.\n- On the offensive glass, San Antonio\u2019s 29% OREB created a steady stream of second-chance opportunities that helped power the road win.\n- New Orleans\u2019 26% OREB was a bright spot in defeat, giving the home team extra chances on its own misses.\n- San Antonio lived at the line with a 26% FT rate, adding another meaningful edge in the road victory."
     }
   },
   "decomposition_model_id": "json_contributions"
