@@ -2176,6 +2176,21 @@
       "generated_at": "2026-12-22T06:02:41.430080",
       "model": "gpt-5.4",
       "eight_factors": "- New York's shaky 51% eFG left the visitors short on shot-making, a major driver of Cleveland's win.\n- Cleveland shot an efficient 56% eFG, giving the home side a strong offensive foundation.\n- Second-chance looks were scarce for Cleveland at 20% OREB, a bright spot for New York that helped keep the game competitive.\n- New York rarely got to the stripe, posting an anemic 14% free-throw rate that undercut its offense.\n- Cleveland also struggled to draw fouls, managing just a 16% free-throw rate in a category that favored New York.\n- Sloppy New York ball handling at 85% gifted Cleveland extra possessions via turnovers."
+    },
+    "0022600421": {
+      "generated_at": "2026-12-23T06:01:16.702128",
+      "model": "gpt-5.4",
+      "eight_factors": "- Detroit's blistering 66% eFG was the game's biggest swing, powering the road win with elite shot-making.\n- Oklahoma City's own 62% eFG was a major bright spot in defeat, keeping the home side in range even as it fell short.\n- On the other end of the possession battle, Oklahoma City coughed it up with a shaky 79% ball handling mark, gifting Detroit too many extra chances via turnovers.\n- Oklahoma City crashed the offensive glass at a dominant 41% clip, creating a steady stream of second-chance opportunities that kept them competitive.\n- Detroit also generated extra looks for itself with a strong 35% OREB, another boost that helped the visitors close out the 10-point win."
+    },
+    "0022600422": {
+      "generated_at": "2026-12-23T06:01:20.902525",
+      "model": "gpt-5.4",
+      "eight_factors": "- Dallas's elite 64% eFG was the game's biggest swing, fueling the road win with blistering shot-making.\n- At 43% OREB, Dallas repeatedly reclaimed its own misses and created a steady stream of second-chance opportunities for itself.\n- Golden State's 36% OREB was a real bright spot in defeat, generating plenty of extra chances that kept them competitive.\n- Clean 90% ball handling from Golden State helped stabilize its offense, protecting possessions and denying Dallas extra opportunities.\n- Dallas's shaky 84% ball handling gifted Golden State extra possessions via turnovers, but it wasn't enough to change the result.\n- Golden State's 53% eFG was merely steady, and that shooting level still left them behind Dallas's offensive pace.\n- Getting to the line was a problem for Golden State all night, as an anemic 13% FT rate limited easy scoring chances."
+    },
+    "0022600420": {
+      "generated_at": "2026-12-23T06:01:25.521958",
+      "model": "gpt-5.4",
+      "eight_factors": "- Toronto's frigid 43% eFG was the biggest swing in Washington's favor, as the visitors simply couldn't score efficiently.\n- Washington countered with elite 60% eFG shooting, the home side's clearest offensive strength in a seven-point win.\n- Ball security was a bright spot for Toronto in defeat: 88% ball handling kept possessions intact and helped the visitors stay within reach.\n- Washington's shaky 82% ball handling gifted Toronto extra possessions via turnovers and kept the game tighter than it needed to be.\n- On the glass, Toronto created second-chance opportunities for itself with a strong 28% OREB, another factor that kept the visitors competitive.\n- At just 20% OREB, Washington generated few second-chance chances for itself.\n- Toronto also got to the stripe at a solid 25% FT rate, a smaller edge that wasn't enough to overcome the shooting gap."
     }
   },
   "decomposition_model_id": "json_contributions"
