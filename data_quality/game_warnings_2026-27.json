@@ -1,0 +1,29 @@
+{
+  "season": "2026-27",
+  "games": {
+    "0022600142": {
+      "message": "Player minutes and plus-minus aren't available for Q3, because the NBA's play-by-play doesn't show clearly who was on the court.",
+      "under_review": false
+    },
+    "0022600186": {
+      "message": "Player minutes and plus-minus aren't available for overtime, because the NBA's play-by-play doesn't show clearly who was on the court.",
+      "under_review": false
+    },
+    "0022600193": {
+      "message": "Player minutes and plus-minus aren't available for overtime, because the NBA's play-by-play doesn't show clearly who was on the court.",
+      "under_review": false
+    },
+    "0022600293": {
+      "message": "Player minutes and plus-minus aren't available for overtime, because the NBA's play-by-play doesn't show clearly who was on the court.",
+      "under_review": false
+    },
+    "0022600353": {
+      "message": "Player minutes and plus-minus aren't available for overtime, because the NBA's play-by-play doesn't show clearly who was on the court.",
+      "under_review": false
+    },
+    "0022601219": {
+      "message": "Some player minutes for this game may be wrong.",
+      "under_review": true
+    }
+  }
+}
