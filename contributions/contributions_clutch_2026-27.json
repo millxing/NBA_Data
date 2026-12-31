@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
   "data_scope": "clutch",
-  "generated_at": "2026-12-31T06:01:45",
+  "generated_at": "2026-12-31T09:48:23",
   "games": [
     {
       "game_id": "0022600002",
@@ -14835,6 +14835,183 @@
           "ball_handling": 118.2,
           "orebounding": 55.1,
           "free_throws": 25.2
+        },
+        "league_averages": {
+          "efg": 54.0,
+          "ball_handling": 85.1,
+          "oreb": 26.6,
+          "ft_rate": 21.8,
+          "off_rating": 114.0,
+          "pace": 100.2,
+          "efg_p10": 45.6,
+          "efg_p25": 49.4,
+          "efg_p40": 52.2,
+          "efg_p60": 55.6,
+          "efg_p75": 58.4,
+          "efg_p90": 62.8,
+          "ball_handling_p10": 81.0,
+          "ball_handling_p25": 83.5,
+          "ball_handling_p40": 85.1,
+          "ball_handling_p60": 87.1,
+          "ball_handling_p75": 88.7,
+          "ball_handling_p90": 90.7,
+          "oreb_p10": 14.3,
+          "oreb_p25": 18.5,
+          "oreb_p40": 21.7,
+          "oreb_p60": 25.6,
+          "oreb_p75": 28.8,
+          "oreb_p90": 33.3,
+          "ft_rate_p10": 11.2,
+          "ft_rate_p25": 14.8,
+          "ft_rate_p40": 17.6,
+          "ft_rate_p60": 21.3,
+          "ft_rate_p75": 24.7,
+          "ft_rate_p90": 29.9
+        }
+      },
+      "data_scope": "clutch"
+    },
+    {
+      "game_id": "0022600265",
+      "game_info": {
+        "road": "ATL",
+        "home": "OKC",
+        "game_date": "2026-11-18",
+        "game_type": "Regular Season"
+      },
+      "linescore": {
+        "road": {
+          "Q1": 31,
+          "Q2": 33,
+          "Q3": 19,
+          "Q4": 34,
+          "OT": 0,
+          "Total": 117,
+          "Minutes": 2,
+          "Possessions": 3
+        },
+        "home": {
+          "Q1": 29,
+          "Q2": 22,
+          "Q3": 32,
+          "Q4": 29,
+          "OT": 0,
+          "Total": 112,
+          "Minutes": 2,
+          "Possessions": 3
+        }
+      },
+      "factors": {
+        "road": [
+          {
+            "factor": "Shooting (eFG%)",
+            "contribution": 80.3,
+            "value": 0.0,
+            "vs_avg": -54.0
+          },
+          {
+            "factor": "Ball Handling",
+            "contribution": 21.7,
+            "value": 66.7,
+            "vs_avg": -18.4
+          },
+          {
+            "factor": "Off Rebounding",
+            "contribution": 14.7,
+            "value": 0.0,
+            "vs_avg": -26.6
+          },
+          {
+            "factor": "Free Throw Rate",
+            "contribution": -19.9,
+            "value": 100.0,
+            "vs_avg": 78.2
+          }
+        ],
+        "home": [
+          {
+            "factor": "Shooting (eFG%)",
+            "contribution": -80.3,
+            "value": 0.0,
+            "vs_avg": -54.0
+          },
+          {
+            "factor": "Ball Handling",
+            "contribution": 17.6,
+            "value": 100.0,
+            "vs_avg": 14.9
+          },
+          {
+            "factor": "Off Rebounding",
+            "contribution": 3.7,
+            "value": 33.3,
+            "vs_avg": 6.7
+          },
+          {
+            "factor": "Free Throw Rate",
+            "contribution": -5.5,
+            "value": 0.0,
+            "vs_avg": -21.8
+          }
+        ]
+      },
+      "ratings": {
+        "road": [
+          {
+            "metric": "Offensive Rating",
+            "value": 33.3,
+            "vs_avg": -80.6
+          },
+          {
+            "metric": "Defensive Rating",
+            "value": 0.0,
+            "vs_avg": -114.0
+          },
+          {
+            "metric": "Net Rating",
+            "value": 33.3,
+            "vs_avg": 33.3
+          },
+          {
+            "metric": "Pace",
+            "value": 360.0,
+            "vs_avg": 259.8
+          }
+        ],
+        "home": [
+          {
+            "metric": "Offensive Rating",
+            "value": 0.0,
+            "vs_avg": -114.0
+          },
+          {
+            "metric": "Defensive Rating",
+            "value": 33.3,
+            "vs_avg": -80.6
+          },
+          {
+            "metric": "Net Rating",
+            "value": -33.3,
+            "vs_avg": -33.3
+          },
+          {
+            "metric": "Pace",
+            "value": 360.0,
+            "vs_avg": 259.8
+          }
+        ]
+      },
+      "model": {
+        "training_games": 18258,
+        "training_start_date": "2019-10-22",
+        "training_end_date": "2026-11-17",
+        "r_squared": 0.932,
+        "intercept": 0.02,
+        "coefficients": {
+          "shooting": 148.7,
+          "ball_handling": 118.1,
+          "orebounding": 55.2,
+          "free_throws": 25.4
         },
         "league_averages": {
           "efg": 54.0,
