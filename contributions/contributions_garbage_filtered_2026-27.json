@@ -37573,9 +37573,9 @@
           },
           {
             "factor": "Off Rebounding",
-            "contribution": 14.7,
-            "value": 0.0,
-            "vs_avg": -26.6
+            "contribution": 0.0,
+            "value": null,
+            "vs_avg": null
           },
           {
             "factor": "Free Throw Rate",
@@ -37599,9 +37599,9 @@
           },
           {
             "factor": "Off Rebounding",
-            "contribution": -14.7,
-            "value": 0.0,
-            "vs_avg": -26.6
+            "contribution": 0.0,
+            "value": null,
+            "vs_avg": null
           },
           {
             "factor": "Free Throw Rate",
